@@ -53,4 +53,4 @@ Malay • Urdu • Hindi
 My portfolio website is hosted right here with GitHub Pages.
 
 ---
-*Learning, building, and protecting, one packet at a time.* ⚡
+*Learning, building, and protecting, one packet at a time.* ⚡. 
