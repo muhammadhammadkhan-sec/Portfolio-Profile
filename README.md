@@ -47,7 +47,7 @@ I am an Information Technology enthusiast from Kuala Lumpur, Malaysia, with a st
 `Kali Linux` `Wireshark` `Nmap` `Cisco Packet Tracer` `Python` `OSINT` `Network Security` `Web Application Security`
 
 ## 🗣️ Languages
-Malay • Urdu • Hindi
+Malay • Urdu • Hindi •English
 
 ## 🌐 Portfolio
 My portfolio website is hosted right here with GitHub Pages.
