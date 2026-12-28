@@ -48,9 +48,5 @@ I am an Information Technology enthusiast from Kuala Lumpur, Malaysia, with a st
 
 ## 🗣️ Languages
 Malay • Urdu • Hindi •English
-
-## 🌐 Portfolio
-My portfolio website is hosted right here with GitHub Pages.
-
 ---
 *Learning, building, and protecting, one packet at a time.* ⚡. 
